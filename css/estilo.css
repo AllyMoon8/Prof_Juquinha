@@ -1,0 +1,124 @@
+ body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f0f0f0;
+}
+
+.container {
+    display: flex;
+    height: 100vh;
+}
+
+.sidebar {
+    width: 200px;
+    background-color: #ebb777;
+    padding: 20px;
+    border-right: 1px solid #ddd;
+}
+
+.profile {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.profile-icon {
+    width: 50px;
+    height: 50px;
+    background-color: #000;
+    border-radius: 50%;
+}
+
+.student-name {
+    width: 100%;
+    padding: 5px;
+    margin-top: 10px;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+}
+
+nav ul li {
+    padding: 10px 0;
+    cursor: pointer;
+}
+
+.main-content {
+    flex: 1;
+    padding: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.calendar {
+    background-color: #fff;
+    padding: 10px;
+    border: 1px solid #ddd;
+}
+
+.calendar h2 {
+    margin: 0;
+    font-size: 1.2em;
+}
+
+.days {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 5px;
+    margin-top: 10px;
+}
+
+.days span {
+    text-align: center;
+    padding: 5px;
+}
+
+.next-class, .class-link {
+    background-color: #6a8b7c;
+    color: #fff;
+    padding: 10px;
+    border: 1px solid #ddd;
+    width: 200px;
+    height: 200px;
+}
+
+.suggested-courses {
+    flex: 1;
+    padding: 10px;
+    border: none;
+    position: fixed;
+    bottom: 10px;
+    width: 100%;
+}
+
+.course-cards {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.card {
+    width: 100px;
+    height: 100px;
+    background-color: #ddd;
+    border: 1px solid #ccc;
+}
+
+.activities {
+    flex: 1;
+    background-color: #ebb777;
+    padding: 10px;
+    border: 1px solid #ddd;
+    width: 25%;
+    height: 400px;
+}
+
+.activity-section p {
+    margin: 5px 0;
+}
+nav{
+    text-align: center;
+}
